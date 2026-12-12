@@ -7,3 +7,7 @@ preview.html
 releases/
 .env
 *.bak.*
+
+# shorts 제작 중간 산출물
+shorts/build/
+__pycache__/

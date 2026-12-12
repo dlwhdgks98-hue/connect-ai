@@ -100,6 +100,22 @@ Connect AI에서 설정만 "Ollama"로 바꿔주시면 끝납니다.
 
 ---
 
+## 🎬 쇼츠 제작 도구 (`shorts/`)
+
+대본과 장면 설정으로 세로형 쇼츠 영상, 썸네일, 설명글을 만드는 스크립트입니다.
+
+```bash
+pip install edge-tts pillow
+cd shorts && python3 make_video.py
+```
+
+- 결과물: `output/jibaniljuligi-first-video.mp4`, `output/thumbnail.jpg`, `output/description.txt`
+- 설정: `shorts/config.json` (대본, 자막, 색상, 목소리)
+- 재료 교체: `shorts/assets/scenes/<장면 id>.png`, `shorts/assets/voice/narration.mp3`를 넣으면 직접 그린 그림과 TTS 대신 사용합니다.
+- 자세한 실행 방법과 교체 방법은 [`shorts/README.md`](shorts/README.md)를 참고하세요.
+
+---
+
 <p align="center">
   <strong>Built for Antigravity & Agent University</strong><br/>
   Designed by <a href="https://github.com/wonseokjung">Jay</a> × Connect AI Architect
